@@ -136,11 +136,11 @@ function Hero() {
 
         <p className="hero-intro">HELLO, I'M SAKSHI PANDAV</p>
         <h1>
-          Building digital
+          Building full-stack
           <br />
-          experiences with
+          solutions for
           <br />
-          <span>code & creativity.</span>
+          <span>real-world problems.</span>
         </h1>
 
         <p className="hero-description">
